@@ -7,7 +7,7 @@
   "minimumCoreVersion": "6.1.0",
   "releaseDate": "2026-07-29",
   "updateType": "notification-test",
-  "enabled": true,
+  "enabled": false,
   "mandatory": false,
   "files": [],
   "changes": [
