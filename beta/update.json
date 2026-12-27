@@ -2,19 +2,26 @@
   "schemaVersion": 1,
   "appName": "AI漫剧导演工作台",
   "channel": "beta",
-  "version": "6.1.1",
-  "coreVersion": "6.1.0",
-  "minimumCoreVersion": "6.1.0",
-  "releaseDate": "2026-07-29",
-  "updateType": "notification-test",
-  "enabled": false,
+  "version": "6.1.2",
+  "coreVersion": "6.1.1",
+  "minimumCoreVersion": "6.1.1",
+  "releaseDate": "2026-12-27",
+  "updateType": "module",
+  "enabled": true,
   "mandatory": false,
-  "files": [],
+  "files": [
+    {
+      "name": "10-extension.js",
+      "size": 10867,
+      "sha256": "c3b6c16705f8141186afa404c0936a21d5d34e8b81363a7a25f97df1c717e5ce"
+    }
+  ],
   "changes": [
-    "作者版在线更新检测测试",
-    "新增软件启动自动更新提醒",
-    "新增正式版与测试版独立更新通道",
-    "新增作者版专属功能",
-    "后续将支持独立模块增量更新"
+    "新增工程统计中心",
+    "新增分镜总时长统计",
+    "新增镜头时长一致性检查",
+    "新增缺失与重复场次提示",
+    "新增人物、场景、怪物和道具资产统计",
+    "新增工程统计报告导出"
   ]
 }
