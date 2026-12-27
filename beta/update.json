@@ -2,17 +2,19 @@
   "schemaVersion": 1,
   "appName": "AI漫剧导演工作台",
   "channel": "beta",
-  "version": "6.1.0",
+  "version": "6.1.1",
   "coreVersion": "6.1.0",
   "minimumCoreVersion": "6.1.0",
-  "releaseDate": "",
-  "updateType": "initial",
-  "enabled": false,
+  "releaseDate": "2026-07-29",
+  "updateType": "notification-test",
+  "enabled": true,
   "mandatory": false,
   "files": [],
   "changes": [
-    "建立作者测试版本通道",
-    "支持后续独立模块测试",
-    "支持正式发布前验证"
+    "作者版在线更新检测测试",
+    "新增软件启动自动更新提醒",
+    "新增正式版与测试版独立更新通道",
+    "新增作者版专属功能",
+    "后续将支持独立模块增量更新"
   ]
 }
