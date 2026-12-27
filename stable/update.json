@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appName": "AI漫剧导演工作台",
+  "channel": "stable",
+  "version": "6.1.0",
+  "coreVersion": "6.1.0",
+  "minimumCoreVersion": "6.1.0",
+  "releaseDate": "",
+  "updateType": "initial",
+  "enabled": false,
+  "mandatory": false,
+  "files": [],
+  "changes": [
+    "首次搭建在线更新系统",
+    "建立正式版本更新通道",
+    "建立独立模块更新架构"
+  ]
+}
